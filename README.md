@@ -43,6 +43,7 @@ My daily DSA solutions in Python
 | [0125-valid-palindrome](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0344-reverse-string/) | Easy |
+| [0567-permutation-in-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0567-permutation-in-string/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0680-valid-palindrome-ii/) | Easy |
 ## Hash Table
@@ -53,6 +54,7 @@ My daily DSA solutions in Python
 | [0438-find-all-anagrams-in-a-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0567-permutation-in-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0567-permutation-in-string/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
@@ -100,6 +102,7 @@ My daily DSA solutions in Python
 | [0209-minimum-size-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
+| [0567-permutation-in-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0567-permutation-in-string/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
@@ -170,6 +173,7 @@ My daily DSA solutions in Python
 | [0125-valid-palindrome](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0344-reverse-string/) | Easy |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
+| [0567-permutation-in-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0567-permutation-in-string/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0680-valid-palindrome-ii/) | Easy |
 ## Manacher
