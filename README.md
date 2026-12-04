@@ -14,6 +14,7 @@ My daily DSA solutions in Python
 | [0053-maximum-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0053-maximum-subarray/) | Medium |
 | [0075-sort-colors](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0075-sort-colors/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0189-rotate-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0189-rotate-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0238-product-of-array-except-self/) | Medium |
@@ -42,6 +43,7 @@ My daily DSA solutions in Python
 | [0042-trapping-rain-water](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0075-sort-colors/) | Medium |
 | [0125-valid-palindrome](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0125-valid-palindrome/) | Easy |
+| [0189-rotate-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0344-reverse-string/) | Easy |
 | [0567-permutation-in-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0567-permutation-in-string/) | Medium |
@@ -158,6 +160,7 @@ My daily DSA solutions in Python
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0189-rotate-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0189-rotate-array/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0523-continuous-subarray-sum/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
