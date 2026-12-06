@@ -61,6 +61,7 @@ My daily DSA solutions in Python
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0076-minimum-window-substring](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0076-minimum-window-substring/) | Hard |
 | [0217-contains-duplicate](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0523-continuous-subarray-sum/) | Medium |
@@ -77,6 +78,7 @@ My daily DSA solutions in Python
 | [0075-sort-colors](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0242-valid-anagram/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -193,6 +195,7 @@ My daily DSA solutions in Python
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0076-minimum-window-substring](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0076-minimum-window-substring/) | Hard |
 | [0125-valid-palindrome](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0125-valid-palindrome/) | Easy |
+| [0242-valid-anagram](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0344-reverse-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
