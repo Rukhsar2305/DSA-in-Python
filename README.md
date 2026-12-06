@@ -8,6 +8,7 @@ My daily DSA solutions in Python
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0011-container-with-most-water/) | Medium |
+| [0014-longest-common-prefix](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0042-trapping-rain-water/) | Hard |
@@ -188,6 +189,7 @@ My daily DSA solutions in Python
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0014-longest-common-prefix](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0014-longest-common-prefix/) | Easy |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0076-minimum-window-substring](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0076-minimum-window-substring/) | Hard |
 | [0125-valid-palindrome](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0125-valid-palindrome/) | Easy |
@@ -201,4 +203,8 @@ My daily DSA solutions in Python
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
