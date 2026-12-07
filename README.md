@@ -11,6 +11,7 @@ My daily DSA solutions in Python
 | [0014-longest-common-prefix](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0035-search-insert-position](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0035-search-insert-position/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0053-maximum-subarray/) | Medium |
 | [0075-sort-colors](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0075-sort-colors/) | Medium |
@@ -130,6 +131,7 @@ My daily DSA solutions in Python
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0035-search-insert-position/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0704-binary-search](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0713-subarray-product-less-than-k/) | Medium |
