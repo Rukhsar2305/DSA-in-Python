@@ -36,6 +36,7 @@ My daily DSA solutions in Python
 | [0992-subarrays-with-k-different-integers](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1314-matrix-block-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1314-matrix-block-sum/) | Medium |
+| [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## Two Pointers
@@ -56,6 +57,7 @@ My daily DSA solutions in Python
 | [0567-permutation-in-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0567-permutation-in-string/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -73,6 +75,7 @@ My daily DSA solutions in Python
 | [0904-fruit-into-baskets](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -82,6 +85,7 @@ My daily DSA solutions in Python
 | [0088-merge-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0242-valid-anagram/) | Easy |
+| [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -137,6 +141,7 @@ My daily DSA solutions in Python
 | [0704-binary-search](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
