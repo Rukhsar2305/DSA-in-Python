@@ -31,6 +31,7 @@ My daily DSA solutions in Python
 | [0704-binary-search](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0724-find-pivot-index/) | Easy |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
@@ -143,6 +144,7 @@ My daily DSA solutions in Python
 | [0278-first-bad-version](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0278-first-bad-version/) | Easy |
 | [0704-binary-search](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0713-subarray-product-less-than-k/) | Medium |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Prefix Sum
