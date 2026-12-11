@@ -140,6 +140,7 @@ My daily DSA solutions in Python
 | [0033-search-in-rotated-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0035-search-insert-position/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0278-first-bad-version/) | Easy |
 | [0704-binary-search](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -239,4 +240,8 @@ My daily DSA solutions in Python
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
