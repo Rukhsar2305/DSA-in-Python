@@ -15,6 +15,7 @@ My daily DSA solutions in Python
 | [0035-search-insert-position](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0035-search-insert-position/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0053-maximum-subarray/) | Medium |
+| [0074-search-a-2d-matrix](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -140,6 +141,7 @@ My daily DSA solutions in Python
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0035-search-insert-position/) | Easy |
+| [0074-search-a-2d-matrix](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0278-first-bad-version](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0278-first-bad-version/) | Easy |
 | [0704-binary-search](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0704-binary-search/) | Easy |
@@ -195,6 +197,7 @@ My daily DSA solutions in Python
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0074-search-a-2d-matrix](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [1314-matrix-block-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1314-matrix-block-sum/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
