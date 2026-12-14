@@ -7,6 +7,7 @@ My daily DSA solutions in Python
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0001-two-sum/) | Easy |
+| [0004-median-of-two-sorted-arrays](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0011-container-with-most-water](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0015-3sum/) | Medium |
@@ -141,6 +142,7 @@ My daily DSA solutions in Python
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0033-search-in-rotated-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0035-search-insert-position/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0074-search-a-2d-matrix/) | Medium |
@@ -206,6 +208,7 @@ My daily DSA solutions in Python
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0053-maximum-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0053-maximum-subarray/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## String
