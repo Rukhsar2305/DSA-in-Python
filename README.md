@@ -28,6 +28,7 @@ My daily DSA solutions in Python
 | [0238-product-of-array-except-self](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0283-move-zeroes](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0283-move-zeroes/) | Easy |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -61,6 +62,7 @@ My daily DSA solutions in Python
 | [0189-rotate-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0344-reverse-string/) | Easy |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0567-permutation-in-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0567-permutation-in-string/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0680-valid-palindrome-ii/) | Easy |
@@ -74,6 +76,7 @@ My daily DSA solutions in Python
 | [0076-minimum-window-substring](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0076-minimum-window-substring/) | Hard |
 | [0217-contains-duplicate](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0242-valid-anagram/) | Easy |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0523-continuous-subarray-sum/) | Medium |
@@ -92,6 +95,7 @@ My daily DSA solutions in Python
 | [0088-merge-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0242-valid-anagram/) | Easy |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Quicksort
@@ -151,6 +155,7 @@ My daily DSA solutions in Python
 | [0162-find-peak-element](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0162-find-peak-element/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0278-first-bad-version](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0278-first-bad-version/) | Easy |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0704-binary-search](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
