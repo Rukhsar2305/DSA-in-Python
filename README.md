@@ -37,6 +37,7 @@ My daily DSA solutions in Python
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0904-fruit-into-baskets/) | Medium |
+| [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
@@ -91,6 +92,7 @@ My daily DSA solutions in Python
 | [0088-merge-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0242-valid-anagram/) | Easy |
+| [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -177,6 +179,7 @@ My daily DSA solutions in Python
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -210,6 +213,7 @@ My daily DSA solutions in Python
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0053-maximum-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0053-maximum-subarray/) | Medium |
+| [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -256,4 +260,20 @@ My daily DSA solutions in Python
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0278-first-bad-version/) | Easy |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
+## Radix Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 <!---LeetCode Topics End-->
