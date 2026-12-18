@@ -46,6 +46,7 @@ My daily DSA solutions in Python
 | [1004-max-consecutive-ones-iii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1314-matrix-block-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1314-matrix-block-sum/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## Two Pointers
@@ -176,6 +177,7 @@ My daily DSA solutions in Python
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1314-matrix-block-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1314-matrix-block-sum/) | Medium |
+| [1480-running-sum-of-1d-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
