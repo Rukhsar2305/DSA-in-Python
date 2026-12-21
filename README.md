@@ -45,6 +45,7 @@ My daily DSA solutions in Python
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1051-height-checker](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1051-height-checker/) | Easy |
 | [1314-matrix-block-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1314-matrix-block-sum/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -103,6 +104,7 @@ My daily DSA solutions in Python
 | [0414-third-maximum-number](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0414-third-maximum-number/) | Easy |
 | [0455-assign-cookies](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0455-assign-cookies/) | Easy |
 | [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
+| [1051-height-checker](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1051-height-checker/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -113,6 +115,7 @@ My daily DSA solutions in Python
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0075-sort-colors/) | Medium |
+| [1051-height-checker](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1051-height-checker/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -290,4 +293,5 @@ My daily DSA solutions in Python
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
+| [1051-height-checker](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1051-height-checker/) | Easy |
 <!---LeetCode Topics End-->
