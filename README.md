@@ -32,6 +32,7 @@ My daily DSA solutions in Python
 | [0414-third-maximum-number](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0414-third-maximum-number/) | Easy |
 | [0455-assign-cookies](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0506-relative-ranks](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0506-relative-ranks/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0704-binary-search](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0704-binary-search/) | Easy |
@@ -103,6 +104,7 @@ My daily DSA solutions in Python
 | [0350-intersection-of-two-arrays-ii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0414-third-maximum-number](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0414-third-maximum-number/) | Easy |
 | [0455-assign-cookies](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0455-assign-cookies/) | Easy |
+| [0506-relative-ranks](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0506-relative-ranks/) | Easy |
 | [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 | [1051-height-checker](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1051-height-checker/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
@@ -196,6 +198,7 @@ My daily DSA solutions in Python
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0506-relative-ranks](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0506-relative-ranks/) | Easy |
 | [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
