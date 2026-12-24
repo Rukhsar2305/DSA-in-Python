@@ -50,6 +50,7 @@ My daily DSA solutions in Python
 | [1051-height-checker](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1051-height-checker/) | Easy |
 | [1314-matrix-block-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1314-matrix-block-sum/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
@@ -94,6 +95,7 @@ My daily DSA solutions in Python
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -111,6 +113,7 @@ My daily DSA solutions in Python
 | [0977-squares-of-a-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1051-height-checker](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1051-height-checker/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
