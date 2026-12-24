@@ -44,6 +44,7 @@ My daily DSA solutions in Python
 | [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1051-height-checker](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1051-height-checker/) | Easy |
@@ -72,6 +73,7 @@ My daily DSA solutions in Python
 | [0567-permutation-in-string](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0567-permutation-in-string/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -106,6 +108,7 @@ My daily DSA solutions in Python
 | [0455-assign-cookies](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0455-assign-cookies/) | Easy |
 | [0506-relative-ranks](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0506-relative-ranks/) | Easy |
 | [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1051-height-checker](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1051-height-checker/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Quicksort
