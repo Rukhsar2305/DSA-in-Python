@@ -211,6 +211,7 @@ My daily DSA solutions in Python
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0506-relative-ranks](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0506-relative-ranks/) | Easy |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 | [1046-last-stone-weight](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1046-last-stone-weight/) | Easy |
 ## Monotonic Queue
@@ -310,4 +311,24 @@ My daily DSA solutions in Python
 | ------- | ------- |
 | [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 | [1051-height-checker](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1051-height-checker/) | Easy |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 <!---LeetCode Topics End-->
