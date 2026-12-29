@@ -36,6 +36,7 @@ My daily DSA solutions in Python
 | [0506-relative-ranks](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0506-relative-ranks/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0628-maximum-product-of-three-numbers](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0704-binary-search](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0724-find-pivot-index/) | Easy |
@@ -114,6 +115,7 @@ My daily DSA solutions in Python
 | [0414-third-maximum-number](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0414-third-maximum-number/) | Easy |
 | [0455-assign-cookies](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0455-assign-cookies/) | Easy |
 | [0506-relative-ranks](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0506-relative-ranks/) | Easy |
+| [0628-maximum-product-of-three-numbers](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0912-sort-an-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0912-sort-an-array/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1051-height-checker](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/1051-height-checker/) | Easy |
@@ -233,6 +235,7 @@ My daily DSA solutions in Python
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0189-rotate-array/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0523-continuous-subarray-sum/) | Medium |
+| [0628-maximum-product-of-three-numbers](https://github.com/Rukhsar2305/DSA-in-Python/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
